@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио Миланы</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+        
+        body {
+            background: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 30px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .name {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 10px;
+            color: #222;
+        }
+        
+        .title {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+        
+        .about {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .about h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .skill {
+            background: #e9ecef;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #495057;
+        }
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .project {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        
+        .project:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .project p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+        
+        .project-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #4a6fa5;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #385d8a;
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: #4a6fa5;
+            border: 1px solid #4a6fa5;
+        }
+        
+        .btn-outline:hover {
+            background: #f0f5ff;
+        }
+        
+        .contacts {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .contacts h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .contact-list {
+            list-style: none;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+        
+        .contact-item i {
+            width: 20px;
+            color: #4a6fa5;
+        }
+        
+        .contact-link {
+            color: #444;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-link:hover {
+            color: #4a6fa5;
+        }
+
+        @media (max-width: 768px) {
+            .projects {
+                grid-template-columns: 1fr;
+            }
+            
+            .name {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1 class="name">Милана</h1>
+    <p class="title">Начинающий верстальщик</p>
+    <div class="about">
+        <h2>Обо мне</h2>
+        <p>Недавно окончила колледж. Активно изучаю веб-разработку. Готова к быстрому обучению и работе в команде.</p>
+        <p><strong>Что умею:</strong></p>
+        <div class="skills">
+            <span class="skill">HTML/CSS</span>
+            <span class="skill">JavaScript (база)</span>
+            <span class="skill">Figma</span>
+            <span class="skill">Tilda</span>
+            <span class="skill">Адаптивная верстка</span>
+            <span class="skill">Git</span>
+        </div>
+    </div>
+    <div class="projects">
+        <div class="project">
+            <h3>Лендинг Terraria</h3>
+            <p>Учебный проект по адаптивной вёрстке. Чистый HTML/CSS, JavaScript для анимаций.</p>
+            <div class="project-links">
+                <a href="https://kilka2000.github.io/terraria-landing/" target="_blank" class="btn">Посмотреть сайт</a>
+                <a href="https://github.com/kilka2000/terraria-landing" target="_blank" class="btn btn-outline">Код на GitHub</a>
+            </div>
+        </div>
+        <div class="project">
+            <h3>Интернет-магазин на Tilda</h3>
+            <p>Учебный проект — одностраничный интернет-магазин, созданный на платформе Tilda.</p>
+            <div class="project-links">
+                <a href="http://project20514796.tilda.ws" target="_blank" class="btn">Посмотреть магазин</a>
+            </div>
+        </div>
+    </div>
+    <div class="contacts">
+        <h2>Контакты</h2>
+        <ul class="contact-list">
+            <li class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <a href="https://gmail.com" class="contact-link">milanaruzeckaa344@gmail.com</a>
+            </li>
+            <li class="contact-item">
+                <i class="fas fa-phone"></i>
+                <a href="tel:+79024227751" class="contact-link">+7 (902) 422-77-51</a>
+            </li>
+            <li class="contact-item">
+                <i class="fab fa-telegram"></i>
+                <a href="https://t.me/@Lima15" target="_blank" class="contact-link">@Lima15</a>
+            </li>
+            <li class="contact-item">
+                <i class="fab fa-vk"></i>
+                <a href="https://vk.com/id587747640" target="_blank" class="contact-link">Милана Ружецкая</a>
+            </li>
+            <li class="contact-item">
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/kilka2000" target="_blank" class="contact-link">GitHub</a>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
